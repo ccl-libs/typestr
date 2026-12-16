@@ -23,7 +23,7 @@ For more examples and API documentation, see [Usage Documentation](docs/usage.md
 
 ## Manual Integration
 
-Download [typestr.h](https://github.com/DanielArndt0/typestr/blob/main/include/typestr.h) from the repository and add it to your project's include directory.
+Download [typestr.h](https://github.com/ccl-libs/typestr/blob/main/include/typestr.h) from the repository and add it to your project's include directory.
 
 Include the header using `#include "typestr.h"`. No separate compilation is required.
 
@@ -38,7 +38,7 @@ include(FetchContent)
 
 FetchContent_Declare(
     typestr
-    GIT_REPOSITORY https://github.com/DanielArndt0/typestr.git
+    GIT_REPOSITORY https://github.com/ccl-libs/typestr.git
     GIT_TAG v1.0.0
 )
 
